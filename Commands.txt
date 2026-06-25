@@ -1,0 +1,364 @@
+========================
+GIT COMMANDS
+========================
+
+git clone <repo-url>
+Usage: Download repository from GitHub
+
+git status
+Usage: Check modified/new files
+
+git pull
+Usage: Pull latest code from GitHub
+
+git add .
+Usage: Stage all files
+
+git commit -m "message"
+Usage: Commit changes locally
+
+git push
+Usage: Push code to GitHub
+
+git checkout -b branch-name
+Usage: Create new branch
+
+git checkout branch-name
+Usage: Switch branch
+
+git branch
+Usage: List branches
+
+git merge branch-name
+Usage: Merge branch
+
+git log
+Usage: View commit history
+
+git stash
+Usage: Temporarily save changes
+
+git stash pop
+Usage: Restore stashed changes
+
+git reset --hard HEAD~1
+Usage: Remove last commit
+
+
+========================
+NODE / NPM COMMANDS
+========================
+
+node -v
+Usage: Check Node.js version
+
+npm -v
+Usage: Check npm version
+
+npm install
+Usage: Install dependencies
+
+npm install package-name
+Usage: Install package
+
+npm install package-name --save-dev
+Usage: Install dev dependency
+
+npm start
+Usage: Start project
+
+npm run dev
+Usage: Start development server
+
+npm run build
+Usage: Create production build
+
+
+========================
+PM2 COMMANDS
+========================
+
+npm install -g pm2
+Usage: Install PM2 globally
+
+pm2 start server.js --name backend
+Usage: Start backend server
+
+pm2 start npm --name backend -- start
+Usage: Start npm app using PM2
+
+pm2 list
+Usage: Show running PM2 apps
+
+pm2 logs
+Usage: Show all logs
+
+pm2 logs backend
+Usage: Show backend logs
+
+pm2 logs --lines 100
+Usage: Show last 100 logs
+
+pm2 restart backend
+Usage: Restart backend
+
+pm2 reload backend
+Usage: Reload backend without downtime
+
+pm2 stop backend
+Usage: Stop backend
+
+pm2 delete backend
+Usage: Delete backend from PM2
+
+pm2 monit
+Usage: Monitor CPU/RAM
+
+pm2 show backend
+Usage: Show backend details
+
+pm2 flush
+Usage: Clear PM2 logs
+
+pm2 save
+Usage: Save running processes
+
+pm2 startup
+Usage: Enable auto startup after reboot
+
+
+========================
+NGINX COMMANDS
+========================
+
+start nginx
+Usage: Start nginx
+
+nginx
+Usage: Alternative nginx start
+
+nginx -s stop
+Usage: Graceful stop nginx
+
+nginx -s quit
+Usage: Fast stop nginx
+
+nginx -s reload
+Usage: Reload nginx config
+
+nginx -t
+Usage: Test nginx config
+
+taskkill /F /IM nginx.exe
+Usage: Force stop nginx
+
+taskkill /F /IM nginx.exe
+start nginx
+Usage: Restart nginx
+
+C:\nginx\conf\nginx.conf
+Usage: Nginx config location
+
+
+========================
+NGINX CONFIGS
+========================
+
+proxy_pass http://localhost:5000;
+Usage: Forward request to backend
+
+server_name amudhasuperstores.com www.amudhasuperstores.com;
+Usage: Bind domain names
+
+listen 443 ssl;
+Usage: Enable HTTPS
+
+return 301 https://$host$request_uri;
+Usage: Redirect HTTP to HTTPS
+
+ssl_certificate C:/ssl/fullchain.pem;
+ssl_certificate_key C:/ssl/privkey.pem;
+Usage: SSL certificate paths
+
+
+========================
+NETWORK COMMANDS
+========================
+
+netstat -ano | findstr :80
+Usage: Check port 80 usage
+
+netstat -ano | findstr :443
+Usage: Check port 443 usage
+
+netstat -ano | findstr :5000
+Usage: Check backend port
+
+taskkill /PID 1234 /F
+Usage: Kill process by PID
+
+ipconfig
+Usage: Check local IP
+
+ipconfig /flushdns
+Usage: Flush DNS cache
+
+nslookup amudhasuperstores.com
+Usage: Check DNS propagation
+
+ping amudhasuperstores.com
+Usage: Ping domain
+
+
+========================
+SSL / WIN-ACME
+========================
+
+wacs.exe
+Usage: Run SSL generator
+
+N → Create new certificate
+Usage: Start SSL generation
+
+amudhasuperstores.com
+www.amudhasuperstores.com
+Usage: Domains for SSL
+
+C:\ProgramData\win-acme\
+Usage: SSL storage location
+
+
+========================
+PRISMA COMMANDS
+========================
+
+npm install prisma --save-dev
+Usage: Install Prisma
+
+npm install prisma@6.19.1 @prisma/client@6.19.1
+Usage: Install specific Prisma version
+
+npm install @prisma/client
+Usage: Install Prisma client
+
+npx prisma generate
+Usage: Generate Prisma client
+
+npx prisma migrate dev --name init
+Usage: Create initial migration
+
+npx prisma migrate dev --name auth-init
+Usage: Create auth migration
+
+npx prisma migrate dev --name add_priority_fields
+Usage: Add DB fields
+
+npx prisma migrate dev -n add_category_image_hash
+Usage: Create migration
+
+npx prisma migrate deploy
+Usage: Run production migration
+
+npx prisma studio
+Usage: Open Prisma Studio
+
+
+========================
+VALKEY / REDIS
+========================
+
+wsl -d Ubuntu
+Usage: Open Ubuntu WSL
+
+sudo service valkey-server start
+Usage: Start Valkey server
+
+sudo service valkey-server stop
+Usage: Stop Valkey server
+
+valkey-cli FLUSHALL
+Usage: Clear all cache
+
+
+========================
+DEPLOYMENT COMMANDS
+========================
+
+git pull
+Usage: Pull latest production code
+
+npm install
+Usage: Install dependencies
+
+npx prisma migrate deploy
+Usage: Run production migrations
+
+node index.js
+Usage: Start backend manually
+
+
+========================
+MKCERT / LOCAL SSL
+========================
+
+mkcert -install
+Usage: Install mkcert
+
+mkcert 192.168.0.212 localhost
+Usage: Generate local SSL cert
+
+npm install -g local-ssl-proxy
+Usage: Install local SSL proxy
+
+local-ssl-proxy --source 3001 --target 3000 --cert 192.168.0.212+1.pem --key 192.168.0.212+1-key.pem
+Usage: Run local HTTPS proxy
+
+local-ssl-proxy --source 3001 --target 3000 --cert 192.168.1.12+1.pem --key 192.168.1.12+1-key.pem
+Usage: Run local HTTPS proxy
+
+
+========================
+WINDOWS COMMANDS
+========================
+
+shell:startup
+Usage: Open startup folder
+
+192.168.1.1
+Usage: Open router admin page
+
+192.168.0.1
+Usage: Alternative router page
+
+
+========================
+FIREWALL COMMANDS
+========================
+
+netsh advfirewall firewall add rule name="HTTP 80" dir=in action=allow protocol=TCP localport=80
+Usage: Open port 80
+
+netsh advfirewall firewall add rule name="HTTPS 443" dir=in action=allow protocol=TCP localport=443
+Usage: Open port 443
+
+
+========================
+BACKEND HEALTH CHECK
+========================
+
+curl http://localhost:5000
+Usage: Test backend locally
+
+http://localhost:5000
+Usage: Open backend in browser
+
+https://www.amudhasuperstores.com
+Usage: Test live website
+
+
+========================
+USEFUL PROJECT COMMANDS
+========================
+
+tree /F > project-structure.txt
+Usage: Export folder structure
